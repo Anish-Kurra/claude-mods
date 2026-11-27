@@ -2,7 +2,7 @@
   "name": "claude-mods",
   "owner": { "name": "Anish-Kurra" },
   "plugins": [
-    { "name": "aurora", "source": "./aurora", "description": "A night-sky look: drifting aurora backdrop, starlit palette, glassy message bubbles and a soft ambient hum." },
+    { "name": "aurora", "source": "./aurora", "description": "A light-blue sky look: drifting pastel aurora backdrop, airy palette, glassy message bubbles and a soft ambient hum." },
     { "name": "stardust", "source": "./stardust", "description": "Sparkly chrome: a live turn-stats status line, starlit spinner words and a gradient terminal status bar." }
   ]
 }

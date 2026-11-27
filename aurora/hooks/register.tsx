@@ -2,54 +2,53 @@ import type { Register, ThemeSetArgs, ThemeSound, ThemeStyle } from 'claude-code
 
 import { makeColors } from './make-colors.js'
 
-// A night sky over dark hills: the palette is ink-blue with starlight text,
-// and the accents are the aurora's own violet, teal and green.
+// A clear daytime sky: light-blue paper surfaces with deep-navy text, and
+// the accents are the aurora's own violet, teal and green.
 const { theme, problems } = makeColors({
   label: 'Aurora',
-  only: 'dark',
-  roles: { accent: '#7c8cff', danger: '#ff6b8a', success: '#3fe0a6', warning: '#ffc266', pro: '#c58bff' },
-  dark: {
+  only: 'light',
+  roles: { accent: '#3a64d6', danger: '#d23a5c', success: '#1f9a6e', warning: '#b7791f', pro: '#7a4fd0' },
+  light: {
     gray: {
       anchors: {
-        'surface-0': '#0a0c1c',
-        'surface-1': '#10132a',
-        'surface-2': '#151935',
-        'surface-3': '#1a1f3e',
-        'text-primary': '#eef0ff',
-        'text-secondary': '#c6cbee',
-        'text-muted': '#9ea4cc',
+        'surface-0': '#e4f0fb',
+        'surface-1': '#edf5fd',
+        'surface-2': '#f3f8fe',
+        'text-primary': '#0f2340',
+        'text-secondary': '#2f4566',
+        'text-muted': '#4d6283',
       },
     },
-    git: { added: '#3fe0a6', removed: '#ff6b8a', modified: '#ffc266', merged: '#c58bff' },
+    git: { added: '#137a55', removed: '#b52d4c', modified: '#8f5c0c', merged: '#6a3fc0' },
   },
 })
 
 const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#04050d"/>
-<stop offset="0.55" stop-color="#0a0f2a"/>
-<stop offset="1" stop-color="#151a3d"/>
+<stop offset="0" stop-color="#9fcdf3"/>
+<stop offset="0.55" stop-color="#c8e4fa"/>
+<stop offset="1" stop-color="#e8f4fd"/>
 </linearGradient>
-<linearGradient id="green" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#3fe0a6" stop-opacity="0"/>
-<stop offset="0.45" stop-color="#3fe0a6" stop-opacity="0.55"/>
-<stop offset="1" stop-color="#3fe0a6" stop-opacity="0"/>
+<linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset="0.45" stop-color="#ffffff" stop-opacity="0.7"/>
+<stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
 </linearGradient>
-<linearGradient id="violet" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#b07cff" stop-opacity="0"/>
-<stop offset="0.5" stop-color="#9b6bff" stop-opacity="0.5"/>
-<stop offset="1" stop-color="#7c8cff" stop-opacity="0"/>
+<linearGradient id="lavender" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#c9b8ff" stop-opacity="0"/>
+<stop offset="0.5" stop-color="#b9a8ff" stop-opacity="0.45"/>
+<stop offset="1" stop-color="#a8b8ff" stop-opacity="0"/>
 </linearGradient>
-<linearGradient id="teal" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#3cc6ff" stop-opacity="0"/>
-<stop offset="0.5" stop-color="#3cc6ff" stop-opacity="0.45"/>
-<stop offset="1" stop-color="#3cc6ff" stop-opacity="0"/>
+<linearGradient id="mint" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#9ff0d4" stop-opacity="0"/>
+<stop offset="0.5" stop-color="#8fe8cc" stop-opacity="0.4"/>
+<stop offset="1" stop-color="#8fe8cc" stop-opacity="0"/>
 </linearGradient>
-<radialGradient id="moon" cx="0.5" cy="0.5" r="0.5">
-<stop offset="0" stop-color="#fdf8e8" stop-opacity="0.95"/>
-<stop offset="0.35" stop-color="#e9e4ff" stop-opacity="0.35"/>
-<stop offset="1" stop-color="#e9e4ff" stop-opacity="0"/>
+<radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#fffdf2" stop-opacity="1"/>
+<stop offset="0.3" stop-color="#fff6d8" stop-opacity="0.6"/>
+<stop offset="1" stop-color="#fff6d8" stop-opacity="0"/>
 </radialGradient>
 <filter id="soft" x="-20%" y="-50%" width="140%" height="200%">
 <feGaussianBlur stdDeviation="22"/>
@@ -66,13 +65,13 @@ const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" p
 @keyframes sway1 { from { transform: translateX(-60px) skewX(-6deg) scaleY(0.95); opacity: 0.8; } to { transform: translateX(80px) skewX(5deg) scaleY(1.08); opacity: 1; } }
 @keyframes sway2 { from { transform: translateX(70px) skewX(4deg) scaleY(1.05); opacity: 0.65; } to { transform: translateX(-90px) skewX(-5deg) scaleY(0.92); opacity: 0.95; } }
 @keyframes sway3 { from { transform: translateX(-40px) scaleY(0.9); opacity: 0.55; } to { transform: translateX(60px) scaleY(1.1); opacity: 0.85; } }
-@keyframes twinkle { from { opacity: 0.35; } to { opacity: 1; } }
+@keyframes twinkle { from { opacity: 0.2; } to { opacity: 0.7; } }
 @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-40px); } }
 </style>
-<!-- night sky -->
+<!-- light blue sky -->
 <rect width="1600" height="1000" fill="url(#sky)"/>
-<!-- stars -->
-<g class="drift" fill="#eef0ff">
+<!-- sparkles -->
+<g class="drift" fill="#ffffff">
 <g class="twinkle-a" opacity="0.8">
 <circle cx="80" cy="60" r="1.4"/><circle cx="210" cy="140" r="1"/><circle cx="330" cy="40" r="1.6"/>
 <circle cx="470" cy="110" r="1.1"/><circle cx="610" cy="30" r="1.3"/><circle cx="760" cy="90" r="1"/>
@@ -90,18 +89,18 @@ const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" p
 <circle cx="30" cy="640" r="1.1"/><circle cx="1590" cy="680" r="0.9"/><circle cx="200" cy="660" r="1"/>
 </g>
 </g>
-<!-- moon, top right -->
-<circle cx="1390" cy="150" r="90" fill="url(#moon)"/>
-<circle cx="1390" cy="150" r="22" fill="#fbf6e6" opacity="0.92"/>
-<!-- aurora ribbons -->
+<!-- sun glow, top right -->
+<circle cx="1390" cy="150" r="140" fill="url(#sun)"/>
+<circle cx="1390" cy="150" r="30" fill="#fffdf4" opacity="0.95"/>
+<!-- pastel ribbons -->
 <g filter="url(#soft)">
-<path class="ribbon r1" d="M-100 260 C 200 120, 420 360, 720 230 S 1180 120, 1700 250 L 1700 420 C 1300 300, 1000 470, 700 380 S 200 300, -100 430 Z" fill="url(#green)"/>
-<path class="ribbon r2" d="M-100 170 C 260 60, 520 260, 860 150 S 1320 60, 1700 160 L 1700 300 C 1320 220, 980 360, 640 270 S 160 220, -100 320 Z" fill="url(#violet)"/>
-<path class="ribbon r3" d="M-100 340 C 300 260, 600 430, 960 330 S 1400 260, 1700 360 L 1700 470 C 1400 390, 1100 520, 800 450 S 260 400, -100 500 Z" fill="url(#teal)"/>
+<path class="ribbon r1" d="M-100 260 C 200 120, 420 360, 720 230 S 1180 120, 1700 250 L 1700 420 C 1300 300, 1000 470, 700 380 S 200 300, -100 430 Z" fill="url(#white)"/>
+<path class="ribbon r2" d="M-100 170 C 260 60, 520 260, 860 150 S 1320 60, 1700 160 L 1700 300 C 1320 220, 980 360, 640 270 S 160 220, -100 320 Z" fill="url(#lavender)"/>
+<path class="ribbon r3" d="M-100 340 C 300 260, 600 430, 960 330 S 1400 260, 1700 360 L 1700 470 C 1400 390, 1100 520, 800 450 S 260 400, -100 500 Z" fill="url(#mint)"/>
 </g>
 <!-- hills -->
-<path d="M0 860 C 160 800, 300 830, 460 790 S 760 820, 920 780 S 1240 800, 1400 770 S 1560 790, 1600 780 L 1600 1000 L 0 1000 Z" fill="#0b0e22"/>
-<path d="M0 920 C 220 880, 420 910, 640 875 S 1020 905, 1220 870 S 1500 895, 1600 880 L 1600 1000 L 0 1000 Z" fill="#070917"/>
+<path d="M0 860 C 160 800, 300 830, 460 790 S 760 820, 920 780 S 1240 800, 1400 770 S 1560 790, 1600 780 L 1600 1000 L 0 1000 Z" fill="#a9cdee"/>
+<path d="M0 920 C 220 880, 420 910, 640 875 S 1020 905, 1220 870 S 1500 895, 1600 880 L 1600 1000 L 0 1000 Z" fill="#8fbde6"/>
 </svg>`
 
 const SOUND: ThemeSound = {
@@ -126,7 +125,7 @@ const SOUND: ThemeSound = {
 
 const STYLE: ThemeStyle = {
   Text: { fontFamily: ['sans'], fontSize: 15, lineHeight: 24 },
-  Heading: { color: '#c3cbff', fontWeight: 'semibold', letterSpacing: 0.3 },
+  Heading: { color: '#2a4fb8', fontWeight: 'semibold', letterSpacing: 0.3 },
   UserMessage: {
     color: '#ffffff',
     backgroundColor: '#4a56d0',
@@ -134,22 +133,22 @@ const STYLE: ThemeStyle = {
     radius: [18, 18, 4, 18],
     paddingX: 16,
     paddingY: 12,
-    shadow: { y: 4, blur: 18, color: '#5a47d455' },
+    shadow: { y: 4, blur: 18, color: '#3a64d640' },
   },
   AssistantMessage: {
-    color: '#eef0ff',
-    backgroundColor: '#10132af2',
-    borderColor: '#7c8cff2e',
+    color: '#0f2340',
+    backgroundColor: '#fffffff0',
+    borderColor: '#3a64d62e',
     borderWidth: 1,
     radius: [4, 18, 18, 18],
     padding: 16,
-    shadow: { y: 6, blur: 24, color: '#00000066' },
+    shadow: { y: 6, blur: 24, color: '#1e3a6a26' },
   },
   ToolUse: {
-    color: '#c6cbee',
+    color: '#2f4566',
     fontFamily: ['mono'],
-    backgroundColor: '#151935f2',
-    borderColor: '#3fe0a633',
+    backgroundColor: '#f3f8fef2',
+    borderColor: '#3a64d633',
     radius: 10,
     paddingX: 10,
     paddingY: 4,
@@ -158,8 +157,8 @@ const STYLE: ThemeStyle = {
 
 const BASE: ThemeSetArgs = {
   colors: theme,
-  overrideColorScheme: 'dark',
-  backdrop: { scene: 'aurora', glass: { blur: 20, tint: '#0a0c1c', opacity: 0.55 } },
+  overrideColorScheme: 'light',
+  backdrop: { scene: 'aurora', glass: { blur: 20, tint: '#f3f8fe', opacity: 0.6 } },
 }
 
 export const register: Register = on => {
@@ -202,6 +201,6 @@ export const register: Register = on => {
 
     const { Svg } = $.ui.resolve(e)
 
-    return <Svg source={SCENE} alt="Aurora ribbons drifting over a starry night sky and dark hills" isInteractive />
+    return <Svg source={SCENE} alt="Soft pastel ribbons drifting across a light blue sky over gentle hills" isInteractive />
   })
 }
