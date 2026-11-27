@@ -26,9 +26,9 @@ const { theme, problems } = makeColors({
 const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#9fcdf3"/>
-<stop offset="0.55" stop-color="#c8e4fa"/>
-<stop offset="1" stop-color="#e8f4fd"/>
+<stop offset="0" stop-color="#3f7fc4"/>
+<stop offset="0.55" stop-color="#679fd9"/>
+<stop offset="1" stop-color="#93bfea"/>
 </linearGradient>
 <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
@@ -68,7 +68,7 @@ const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" p
 @keyframes twinkle { from { opacity: 0.2; } to { opacity: 0.7; } }
 @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-40px); } }
 </style>
-<!-- light blue sky -->
+<!-- blue sky -->
 <rect width="1600" height="1000" fill="url(#sky)"/>
 <!-- sparkles -->
 <g class="drift" fill="#ffffff">
@@ -99,8 +99,8 @@ const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" p
 <path class="ribbon r3" d="M-100 340 C 300 260, 600 430, 960 330 S 1400 260, 1700 360 L 1700 470 C 1400 390, 1100 520, 800 450 S 260 400, -100 500 Z" fill="url(#mint)"/>
 </g>
 <!-- hills -->
-<path d="M0 860 C 160 800, 300 830, 460 790 S 760 820, 920 780 S 1240 800, 1400 770 S 1560 790, 1600 780 L 1600 1000 L 0 1000 Z" fill="#a9cdee"/>
-<path d="M0 920 C 220 880, 420 910, 640 875 S 1020 905, 1220 870 S 1500 895, 1600 880 L 1600 1000 L 0 1000 Z" fill="#8fbde6"/>
+<path d="M0 860 C 160 800, 300 830, 460 790 S 760 820, 920 780 S 1240 800, 1400 770 S 1560 790, 1600 780 L 1600 1000 L 0 1000 Z" fill="#5e93cc"/>
+<path d="M0 920 C 220 880, 420 910, 640 875 S 1020 905, 1220 870 S 1500 895, 1600 880 L 1600 1000 L 0 1000 Z" fill="#4a7fbb"/>
 </svg>`
 
 const SOUND: ThemeSound = {
@@ -201,6 +201,6 @@ export const register: Register = on => {
 
     const { Svg } = $.ui.resolve(e)
 
-    return <Svg source={SCENE} alt="Soft pastel ribbons drifting across a light blue sky over gentle hills" isInteractive />
+    return <Svg source={SCENE} alt="Soft pastel ribbons drifting across a blue sky over gentle hills" isInteractive />
   })
 }
