@@ -26,11 +26,6 @@ const { theme, problems } = makeColors({
 
 const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
 <defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#071230"/>
-<stop offset="0.55" stop-color="#0d1f4a"/>
-<stop offset="1" stop-color="#173068"/>
-</linearGradient>
 <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
 <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.7"/>
@@ -70,7 +65,7 @@ const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" p
 @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-40px); } }
 </style>
 <!-- deep navy sky -->
-<rect width="1600" height="1000" fill="url(#sky)"/>
+<rect width="1600" height="1000" fill="#0b1a40"/>
 <!-- sparkles -->
 <g class="drift" fill="#ffffff">
 <g class="twinkle-a" opacity="0.8">
@@ -130,6 +125,7 @@ const STYLE: ThemeStyle = {
   UserMessage: {
     color: '#ffffff',
     backgroundColor: '#4a56d0',
+    fill: { gradient: { stops: ['#5a47d4', '#3a64d6'], angle: 135 } },
     radius: [18, 18, 4, 18],
     paddingX: 16,
     paddingY: 12,
