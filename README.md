@@ -2,7 +2,7 @@
 
 Two mods that make Claude Code look fancy.
 
-- **aurora**: a deep-navy night theme for the Claude desktop and mobile apps. Soft aurora ribbons drift slowly across a starry navy sky, with a navy palette, gradient message bubbles, glassy reply cards and an optional soft ambient sound (press the speaker in the session's title bar).
+- **aurora**: a deep-navy night theme for the Claude desktop and mobile apps. Soft aurora ribbons drift slowly across a starry navy sky, with a navy palette, solid blue message bubbles, glassy reply cards and an optional soft ambient sound (press the speaker in the session's title bar).
 - **stardust**: a live status line with turn stats (time, tool calls), starlit spinner words, a toast after long turns, and a gradient badge in the terminal's status bar.
 
 ## Install

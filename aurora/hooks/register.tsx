@@ -130,7 +130,6 @@ const STYLE: ThemeStyle = {
   UserMessage: {
     color: '#ffffff',
     backgroundColor: '#4a56d0',
-    fill: { gradient: { stops: ['#5a47d4', '#3a64d6'], angle: 135 } },
     radius: [18, 18, 4, 18],
     paddingX: 16,
     paddingY: 12,
