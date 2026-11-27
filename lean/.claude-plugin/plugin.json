@@ -1,0 +1,1 @@
+{ "name": "lean", "version": "0.1.0", "description": "Spends fewer tokens: trims huge command output, steers Claude away from reading lockfiles and build output, tightens compaction summaries, and shows context use in the status line." }

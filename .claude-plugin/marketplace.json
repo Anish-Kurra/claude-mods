@@ -3,6 +3,7 @@
   "owner": { "name": "Anish-Kurra" },
   "plugins": [
     { "name": "aurora", "source": "./aurora", "description": "A night-sky look: drifting aurora backdrop, starlit palette, glassy message bubbles and a soft ambient hum." },
-    { "name": "stardust", "source": "./stardust", "description": "Sparkly chrome: a live turn-stats status line, starlit spinner words and a gradient terminal status bar." }
+    { "name": "stardust", "source": "./stardust", "description": "Sparkly chrome: a live turn-stats status line, starlit spinner words and a gradient terminal status bar." },
+    { "name": "lean", "source": "./lean", "description": "Spends fewer tokens: trims huge command output, steers Claude away from reading lockfiles and build output, tightens compaction summaries, and shows context use in the status line." }
   ]
 }
