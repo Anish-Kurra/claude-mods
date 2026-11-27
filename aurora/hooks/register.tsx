@@ -25,31 +25,6 @@ const { theme, problems } = makeColors({
 })
 
 const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
-<defs>
-<linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-<stop offset="0.45" stop-color="#ffffff" stop-opacity="0.7"/>
-<stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-</linearGradient>
-<linearGradient id="lavender" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#c9b8ff" stop-opacity="0"/>
-<stop offset="0.5" stop-color="#b9a8ff" stop-opacity="0.45"/>
-<stop offset="1" stop-color="#a8b8ff" stop-opacity="0"/>
-</linearGradient>
-<linearGradient id="mint" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#9ff0d4" stop-opacity="0"/>
-<stop offset="0.5" stop-color="#8fe8cc" stop-opacity="0.4"/>
-<stop offset="1" stop-color="#8fe8cc" stop-opacity="0"/>
-</linearGradient>
-<radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
-<stop offset="0" stop-color="#fffdf2" stop-opacity="1"/>
-<stop offset="0.3" stop-color="#fff6d8" stop-opacity="0.6"/>
-<stop offset="1" stop-color="#fff6d8" stop-opacity="0"/>
-</radialGradient>
-<filter id="soft" x="-20%" y="-50%" width="140%" height="200%">
-<feGaussianBlur stdDeviation="22"/>
-</filter>
-</defs>
 <style>
 .ribbon { transform-box: fill-box; transform-origin: 50% 50%; }
 .r1 { animation: sway1 38s ease-in-out infinite alternate; }
@@ -85,14 +60,13 @@ const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" p
 <circle cx="30" cy="640" r="1.1"/><circle cx="1590" cy="680" r="0.9"/><circle cx="200" cy="660" r="1"/>
 </g>
 </g>
-<!-- moon glow, top right -->
-<circle cx="1390" cy="150" r="110" fill="url(#sun)"/>
+<!-- moon, top right -->
 <circle cx="1390" cy="150" r="22" fill="#fbf6e6" opacity="0.92"/>
-<!-- pastel ribbons -->
-<g filter="url(#soft)">
-<path class="ribbon r1" d="M-100 260 C 200 120, 420 360, 720 230 S 1180 120, 1700 250 L 1700 420 C 1300 300, 1000 470, 700 380 S 200 300, -100 430 Z" fill="url(#white)"/>
-<path class="ribbon r2" d="M-100 170 C 260 60, 520 260, 860 150 S 1320 60, 1700 160 L 1700 300 C 1320 220, 980 360, 640 270 S 160 220, -100 320 Z" fill="url(#lavender)"/>
-<path class="ribbon r3" d="M-100 340 C 300 260, 600 430, 960 330 S 1400 260, 1700 360 L 1700 470 C 1400 390, 1100 520, 800 450 S 260 400, -100 500 Z" fill="url(#mint)"/>
+<!-- flat aurora ribbons -->
+<g>
+<path class="ribbon r1" d="M-100 260 C 200 120, 420 360, 720 230 S 1180 120, 1700 250 L 1700 420 C 1300 300, 1000 470, 700 380 S 200 300, -100 430 Z" fill="#ffffff" fill-opacity="0.10"/>
+<path class="ribbon r2" d="M-100 170 C 260 60, 520 260, 860 150 S 1320 60, 1700 160 L 1700 300 C 1320 220, 980 360, 640 270 S 160 220, -100 320 Z" fill="#b9a8ff" fill-opacity="0.14"/>
+<path class="ribbon r3" d="M-100 340 C 300 260, 600 430, 960 330 S 1400 260, 1700 360 L 1700 470 C 1400 390, 1100 520, 800 450 S 260 400, -100 500 Z" fill="#8fe8cc" fill-opacity="0.12"/>
 </g>
 <!-- hills -->
 <path d="M0 860 C 160 800, 300 830, 460 790 S 760 820, 920 780 S 1240 800, 1400 770 S 1560 790, 1600 780 L 1600 1000 L 0 1000 Z" fill="#0a1736"/>
