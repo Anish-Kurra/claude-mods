@@ -1,8 +1,23 @@
 {
   "name": "claude-mods",
-  "owner": { "name": "Anish-Kurra" },
+  "owner": {
+    "name": "Anish-Kurra"
+  },
   "plugins": [
-    { "name": "aurora", "source": "./aurora", "description": "A night-sky look: drifting aurora backdrop, starlit palette, glassy message bubbles and a soft ambient hum." },
-    { "name": "stardust", "source": "./stardust", "description": "Sparkly chrome: a live turn-stats status line, starlit spinner words and a gradient terminal status bar." }
+    {
+      "name": "aurora",
+      "source": "./aurora",
+      "description": "A night-sky look: drifting aurora backdrop, starlit palette, glassy message bubbles and a soft ambient hum."
+    },
+    {
+      "name": "stardust",
+      "source": "./stardust",
+      "description": "Sparkly chrome: a live turn-stats status line, starlit spinner words and a gradient terminal status bar."
+    },
+    {
+      "name": "haze",
+      "source": "./haze",
+      "description": "A soft sky-blue and sand haze behind every session, with a matching light palette."
+    }
   ]
 }
