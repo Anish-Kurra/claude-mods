@@ -62,7 +62,7 @@ const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" p
 const LOOK: ThemeSetArgs = {
   colors: theme,
   // Light frosted glass, so the haze carries on behind the sidebar and title bar.
-  backdrop: { scene: 'haze', glass: { blur: 12, tint: '#eef1ee', opacity: 0.25 } },
+  backdrop: { scene: 'haze', glass: { blur: 8, tint: '#eef1ee', opacity: 0.12 } },
   overrideColorScheme: 'light',
   style: {
     UserMessage: { backgroundColor: '#f4f6f3ee', radius: 16, shadow: { y: 2, blur: 10, color: '#3b5a6622' } },
