@@ -18,6 +18,16 @@
       "name": "haze",
       "source": "./haze",
       "description": "A soft sky-blue and sand haze behind every session, with a matching light palette."
+    },
+    {
+      "name": "haze-light",
+      "source": "./haze-light",
+      "description": "A lighter Haze: pale sky blue and sand behind every session, with a bright light palette."
+    },
+    {
+      "name": "needs-you",
+      "source": "./needs-you",
+      "description": "Under the prompt, a button for each of your other sessions that is waiting on your input."
     }
   ]
 }

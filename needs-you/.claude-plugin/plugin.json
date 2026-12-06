@@ -1,0 +1,1 @@
+{ "name": "needs-you", "version": "0.1.0", "description": "Under the prompt, a button for each of your other sessions that is waiting on your input.", "types": "./types/index.d.ts" }
