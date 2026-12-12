@@ -3,7 +3,8 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 import { makeColors } from './make-colors.js'
 
 // A hazy morning sky: clear blue in the top-right corner, softening through
-// pale sea-glass into warm sand at the foot.
+// pale sea-glass into warm sand at the foot. The palette itself is sky blue,
+// so a browser tab, which draws no backdrop, still shows the blue.
 const { theme, problems } = makeColors({
   label: 'Haze',
   only: 'light',
@@ -11,12 +12,12 @@ const { theme, problems } = makeColors({
   light: {
     gray: {
       anchors: {
-        'surface-0': '#dcd9cf',
-        'surface-1': '#e6e3da',
-        'surface-2': '#f1efe8',
-        'text-primary': '#1f2a2e',
-        'text-secondary': '#3e4b50',
-        'text-muted': '#56636a',
+        'surface-0': '#c6dce6',
+        'surface-1': '#d6e6ed',
+        'surface-2': '#e6f0f3',
+        'text-primary': '#1a2a31',
+        'text-secondary': '#36494f',
+        'text-muted': '#475960',
       },
     },
   },
@@ -62,10 +63,10 @@ const SCENE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" p
 const LOOK: ThemeSetArgs = {
   colors: theme,
   // Light frosted glass, so the haze carries on behind the sidebar and title bar.
-  backdrop: { scene: 'haze', glass: { blur: 8, tint: '#eef1ee', opacity: 0.12 } },
+  backdrop: { scene: 'haze', glass: { blur: 8, tint: '#dcebf2', opacity: 0.12 } },
   overrideColorScheme: 'light',
   style: {
-    UserMessage: { backgroundColor: '#f4f6f3ee', radius: 16, shadow: { y: 2, blur: 10, color: '#3b5a6622' } },
+    UserMessage: { backgroundColor: '#eef5f8f2', radius: 16, shadow: { y: 2, blur: 10, color: '#3b5a6622' } },
     AssistantMessage: { backgroundColor: '#f7f5eff2', radius: 14, padding: 14, shadow: { y: 2, blur: 12, color: '#3b5a661f' } },
     ToolUse: { backgroundColor: '#f2f1ebe6', radius: 8, paddingX: 8 },
   },
